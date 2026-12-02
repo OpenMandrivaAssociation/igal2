@@ -2,7 +2,7 @@
 
 Name:		igal2
 Version:	2.1
-Release:	3
+Release:	4
 License:	GPLv2+
 Group:		Text tools
 URL:		https://igal.trexler.at/
